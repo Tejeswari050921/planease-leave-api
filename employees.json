@@ -5,6 +5,12 @@
     {"employee_id":"E003","name":"Rohan Kumar","email":"rohan.kumar@demo.com","team_code":"PAY","designation":"Developer","manager_email":"ravi.menon@demo.com","skills":[{"skill":"Java","level":4},{"skill":"Code Review","level":4}]},
     {"employee_id":"E004","name":"Kiran Patel","email":"kiran.patel@demo.com","team_code":"PAY","designation":"Developer","manager_email":"ravi.menon@demo.com","skills":[{"skill":"Java","level":4},{"skill":"Payments API","level":3}]},
     {"employee_id":"E005","name":"Meera Shah","email":"meera.shah@demo.com","team_code":"PAY","designation":"Developer","manager_email":"ravi.menon@demo.com","skills":[{"skill":"Java","level":4},{"skill":"Payments API","level":2},{"skill":"Reporting","level":3},{"skill":"Code Review","level":3}]},
-    {"employee_id":"E006","name":"Arjun Das","email":"arjun.das@demo.com","team_code":"PAY","designation":"Developer","manager_email":"ravi.menon@demo.com","skills":[{"skill":"Java","level":2}]}
+    {"employee_id":"E006","name":"Arjun Das","email":"arjun.das@demo.com","team_code":"PAY","designation":"Developer","manager_email":"ravi.menon@demo.com","skills":[{"skill":"Java","level":2}]},
+    {"employee_id":"E007","name":"Neha Iyer","email":"neha.iyer@demo.com","team_code":"CLD","designation":"Product Owner","manager_email":"","skills":[]},
+{"employee_id":"E008","name":"Vikram Nair","email":"vikram.nair@demo.com","team_code":"CLD","designation":"Developer","manager_email":"neha.iyer@demo.com","skills":[{"skill":"Cloud Infra","level":3},{"skill":"Monitoring","level":4}]},
+{"employee_id":"E009","name":"Priya Sharma","email":"priya.sharma@demo.com","team_code":"CLD","designation":"Developer","manager_email":"neha.iyer@demo.com","skills":[{"skill":"Cloud Infra","level":4},{"skill":"Code Review","level":4}]},
+{"employee_id":"E010","name":"Karthik Reddy","email":"karthik.reddy@demo.com","team_code":"CLD","designation":"Developer","manager_email":"neha.iyer@demo.com","skills":[{"skill":"Cloud Infra","level":4},{"skill":"Kubernetes","level":3}]},
+{"employee_id":"E011","name":"Divya Menon","email":"divya.menon@demo.com","team_code":"CLD","designation":"Developer","manager_email":"neha.iyer@demo.com","skills":[{"skill":"Cloud Infra","level":4},{"skill":"Kubernetes","level":2},{"skill":"Monitoring","level":3},{"skill":"Code Review","level":3}]},
+{"employee_id":"E012","name":"Siddharth Verma","email":"siddharth.verma@demo.com","team_code":"CLD","designation":"Developer","manager_email":"neha.iyer@demo.com","skills":[{"skill":"Cloud Infra","level":2}]}
   ]
 }
