@@ -7,11 +7,15 @@
     {"employee_email":"kiran.patel@demo.com","leave_type":"Annual","year":2026,"total":18,"used":15,"pending":0,"available":3},
     {"employee_email":"meera.shah@demo.com","leave_type":"Annual","year":2026,"total":18,"used":3,"pending":0,"available":15},
     {"employee_email":"arjun.das@demo.com","leave_type":"Annual","year":2026,"total":18,"used":8,"pending":0,"available":10},
-    {"email":"neha.iyer@demo.com","year":2026,"annual_allowance":20,"carried_forward":2,"used_days":3,"remaining_days":19},
-{"email":"vikram.nair@demo.com","year":2026,"annual_allowance":20,"carried_forward":2,"used_days":4,"remaining_days":18},
-{"email":"priya.sharma@demo.com","year":2026,"annual_allowance":20,"carried_forward":0,"used_days":5,"remaining_days":15},
-{"email":"karthik.reddy@demo.com","year":2026,"annual_allowance":20,"carried_forward":3,"used_days":6,"remaining_days":17},
-{"email":"divya.menon@demo.com","year":2026,"annual_allowance":20,"carried_forward":1,"used_days":3,"remaining_days":18},
-{"email":"siddharth.verma@demo.com","year":2026,"annual_allowance":20,"carried_forward":0,"used_days":2,"remaining_days":18}
+   {"employee_email":"neha.iyer@demo.com","leave_type":"Annual","year":2026,"total":18,"used":3,"pending":0,"available":15},
+    {"employee_email":"vikram.nair@demo.com","leave_type":"Annual","year":2026,"total":18,"used":4,"pending":0,"available":14},
+    {"employee_email":"vikram.nair@demo.com","leave_type":"Sick","year":2026,"total":6,"used":1,"pending":0,"available":5},
+    {"employee_email":"priya.sharma@demo.com","leave_type":"Annual","year":2026,"total":18,"used":5,"pending":0,"available":13},
+    {"employee_email":"karthik.reddy@demo.com","leave_type":"Annual","year":2026,"total":18,"used":6,"pending":0.5,"available":11.5},
+    {"employee_email":"karthik.reddy@demo.com","leave_type":"Sick","year":2026,"total":6,"used":0,"pending":0,"available":6},
+    {"employee_email":"divya.menon@demo.com","leave_type":"Annual","year":2026,"total":18,"used":3,"pending":0,"available":15},
+    {"employee_email":"divya.menon@demo.com","leave_type":"Sick","year":2026,"total":6,"used":2,"pending":0,"available":4},
+    {"employee_email":"siddharth.verma@demo.com","leave_type":"Annual","year":2026,"total":18,"used":2,"pending":0,"available":16},
+    {"employee_email":"siddharth.verma@demo.com","leave_type":"Personal","year":2026,"total":3,"used":0,"pending":2,"available":1}
   ]
 }
