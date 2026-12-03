@@ -6,6 +6,12 @@
     {"employee_email":"rohan.kumar@demo.com","leave_type":"Annual","year":2026,"total":18,"used":9,"pending":0,"available":9},
     {"employee_email":"kiran.patel@demo.com","leave_type":"Annual","year":2026,"total":18,"used":15,"pending":0,"available":3},
     {"employee_email":"meera.shah@demo.com","leave_type":"Annual","year":2026,"total":18,"used":3,"pending":0,"available":15},
-    {"employee_email":"arjun.das@demo.com","leave_type":"Annual","year":2026,"total":18,"used":8,"pending":0,"available":10}
+    {"employee_email":"arjun.das@demo.com","leave_type":"Annual","year":2026,"total":18,"used":8,"pending":0,"available":10},
+    {"email":"neha.iyer@demo.com","year":2026,"annual_allowance":20,"carried_forward":2,"used_days":3,"remaining_days":19},
+{"email":"vikram.nair@demo.com","year":2026,"annual_allowance":20,"carried_forward":2,"used_days":4,"remaining_days":18},
+{"email":"priya.sharma@demo.com","year":2026,"annual_allowance":20,"carried_forward":0,"used_days":5,"remaining_days":15},
+{"email":"karthik.reddy@demo.com","year":2026,"annual_allowance":20,"carried_forward":3,"used_days":6,"remaining_days":17},
+{"email":"divya.menon@demo.com","year":2026,"annual_allowance":20,"carried_forward":1,"used_days":3,"remaining_days":18},
+{"email":"siddharth.verma@demo.com","year":2026,"annual_allowance":20,"carried_forward":0,"used_days":2,"remaining_days":18}
   ]
 }
