@@ -13,7 +13,31 @@
     {"leave_id":"L-1011","employee_email":"siddharth.verma@demo.com","leave_type":"Casual","start_date":"2026-12-10","end_date":"2026-12-11","day_count":2,"half_day":false,"status":"Applied","approval_status":"Pending","last_updated":"2026-11-28T14:20:00"},
     {"leave_id":"L-1012","employee_email":"priya.sharma@demo.com","leave_type":"Annual","start_date":"2026-12-21","end_date":"2026-12-24","day_count":4,"half_day":false,"status":"Applied","approval_status":"Approved","last_updated":"2026-11-29T16:00:00"},
     {"leave_id":"L-1013","employee_email":"karthik.reddy@demo.com","leave_type":"Annual","start_date":"2026-12-11","end_date":"2026-12-11","day_count":0.5,"half_day":true,"status":"Tentative","approval_status":"Pending","last_updated":"2026-12-01T10:45:00"},
-    {"leave_id":"L-1014","employee_email":"divya.menon@demo.com","leave_type":"Annual","start_date":"2026-12-16","end_date":"2026-12-17","day_count":2,"half_day":false,"status":"Cancelled","approval_status":"Pending","last_updated":"2026-12-02T15:10:00"}
+    {"leave_id":"L-1014","employee_email":"divya.menon@demo.com","leave_type":"Annual","start_date":"2026-12-16","end_date":"2026-12-17","day_count":2,"half_day":false,"status":"Cancelled","approval_status":"Pending","last_updated":"2026-12-02T15:10:00"},
+    {
+  "leave_id": "L-1015",
+  "employee_email": "arjun.kumar@demo.com",
+  "leave_type": "Sick",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-15",
+  "day_count": 2,
+  "half_day": false,
+  "status": "Applied",
+  "approval_status": "Pending",
+  "last_updated": "2026-12-03T09:30:00"
+},
+{
+  "leave_id": "L-1016",
+  "employee_email": "meera.rao@demo.com",
+  "leave_type": "Casual",
+  "start_date": "2026-12-22",
+  "end_date": "2026-12-22",
+  "day_count": 1,
+  "half_day": false,
+  "status": "Applied",
+  "approval_status": "Approved",
+  "last_updated": "2026-12-04T11:15:00"
+}
    
   ]
 }
